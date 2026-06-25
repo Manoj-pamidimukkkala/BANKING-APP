@@ -1,0 +1,6 @@
+{
+  "name": "Sleek Bank",
+  "description": "Secure, high-fidelity banking app featuring biometric scan simulation, real-time push notification settings, dynamic budget trackers, visual canvas reports, and customizable dashboard widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
