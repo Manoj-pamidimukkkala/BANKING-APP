@@ -1,21 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Android Project Setup Guide
 
-# Run and deploy your AI Studio app
+## Prerequisites
 
-This contains everything you need to run your app locally.
+Before running the project, ensure you have:
 
-View your app in AI Studio: https://ai.studio/apps/644ac43b-0cb3-4b3b-abca-94216f76a35a
+- Android Studio installed
+- A valid Gemini API Key
+- An Android Emulator or physical Android device
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+### 1. Open the Project
 
+1. Launch Android Studio.
+2. Click **Open**.
+3. Select the project directory and open it.
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+### 2. Allow Project Import
+
+- Wait for Android Studio to import the project.
+- If Android Studio suggests fixes for compatibility issues, click **Apply** or **Update** as recommended.
+
+### 3. Configure Environment Variables
+
+1. Create a file named `.env` in the project's root directory.
+2. Add your Gemini API key:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
